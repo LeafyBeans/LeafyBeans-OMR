@@ -15,7 +15,7 @@ Designed as a flexible, teacher-friendly **ZipGrade alternative**, it grades cus
 
 ## ✨ Key Features
 
-* **Custom Printable Answer Sheets (1–200 Items):** Never get locked into fixed 20, 50, or 100-item templates. Generate **Pre-designed** (with customizable school/exam headers and saved local preferences) or **Plain** sheets with **2 to 5 choices (A–E)**, **Horizontal or Vertical** layouts, and labels **inside** or **on top of bubbles**. Print directly from the browser or export as **PNG, JPG, or print-ready PDF** in paper-saving **1-Up, 2-Up, or 4-Up** layouts with cutting guides for A4, Short (Letter), Long (PH Folio), Legal, and A5 paper.
+* **Custom Printable Answer Sheets (1–200 Items):** Never get locked into fixed 20, 50, or 100-item templates. Generate **Pre-designed** (with customizable school/exam headers and saved local preferences) or **Plain** sheets with **2 to 5 choices (A–E)**, **Horizontal or Vertical** layouts, and labels **inside** or **on top of bubbles**. Print directly from the browser or export as **PNG, JPG, or print-ready PDF** in paper-saving **1-Up, 2-Up, or 4-Up** layouts with cutting guides for Fit to Image, A4, Short (Letter), Long (PH Folio), Legal, A5, and A6 paper.
 * **DepEd-Ready Item Analysis & MPS:** Automatically computes **Mean Percentage Score (MPS)**, Standard Deviation, Median, Percentile Ranks, and **Point-Biserial Discriminant Factors** (`r`) to flag problematic test questions.
 * **Live & Post-Scan Re-Grading:** Spotted a typo in an Answer Key or Student List after scanning 45 papers? Edit or replace the key or roster anytime — every student's score, graded image overlay, and Excel report recalculates automatically without re-scanning.
 * **Crash-Safe Local Draft Recovery (`IndexedDB`):** Unsaved batch and append sessions are automatically persisted locally on your device as binary Blobs inside browser `IndexedDB` storage, with cross-device conflict checks so accidental tab closes, crashes, or connection drops won't wipe active work before saving to Google Drive.
@@ -30,7 +30,7 @@ Designed as a flexible, teacher-friendly **ZipGrade alternative**, it grades cus
 ### 1. Generate & Print Your Sheet
 1. Open [LeafyBeans OMR](https://kyeligoyo.pythonanywhere.com/OMR/) and sign in with Google.
 2. Under **Print Sheet**, set your **Total Items** (1–200), **Choices** (`A–B` up to `A–E`), **Layout** (`Horizontal` or `Vertical`), and **Choice Labels** (`Inside Bubbles` or `Top of Bubbles`).
-3. Click **Generate Sheet**, customize your **Pre-designed** exam header (or switch to **Plain Sheet**), then print directly or export a **1-Up, 2-Up, or 4-Up** PDF, PNG, or JPG on A4, Short, or Long (Folio) bond paper.
+3. Click **Generate Sheet**, customize your **Pre-designed** exam header (or switch to **Plain Sheet**), then print directly or export a **1-Up, 2-Up, or 4-Up** PDF, PNG, or JPG sized for Fit to Image, A4, Short (Letter), Long (PH Folio), Legal, A5, or A6 paper.
 
 ### 2. Prepare Your Student List (`.txt`)
 The Student List maps shaded Gender (`M`/`F`) and 2-digit ID bubbles (`01`–`99`) to actual student names:
